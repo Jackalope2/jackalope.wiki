@@ -4,7 +4,7 @@
 
 ## Nodes
 
-Only have one representation of Nodes throughout the application. We probably need an extened interface for internal methods e.g. to update properties without validation (Versioning has to update a lot of protected properties for example)
+Only have one representation of Nodes throughout the application. We probably need an extened interface for internal methods e.g. to update properties without validation (Versioning has to update a lot of protected properties for example). See [[Storage Adapters and Node instantiation]]
 
 ## Factory / Service Container
 
