@@ -2,6 +2,11 @@
 * Have jackalope2/jackalope-jackrabbit and jackalope2/jackalope-doctrine-dbal and so on for storage adapters
 * Split phpcr-utils into jackalope2/query, jackalope2/... repositories
 
+## Class naming
+
+* TODO: Figure out whether storage adapters live in \Jackalope\Storage\Jackrabbit and so on or in \JackalopeJackrabbit\Storage
+* TODO: Decide if we keep appending `Interface` to interfaces
+
 ## Nodes
 
 Only have one representation of Nodes throughout the application. We probably need an extened interface for internal methods e.g. to update properties without validation (Versioning has to update a lot of protected properties for example). See [[Storage Adapters and Node instantiation]]
