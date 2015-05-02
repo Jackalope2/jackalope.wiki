@@ -30,3 +30,7 @@ Should the base transport have an event dispatcher or should this be implementat
 - FinishSave()
 - StoreNodes()
 - etc.
+
+## Flexibility
+
+The storage adapters should make it simple to plug in different clients where that makes sense, e.g. https://github.com/jackalope/jackalope-jackrabbit/issues/29
