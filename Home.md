@@ -4,3 +4,6 @@ Lets plan how to refactor jackalope!
 * [[Storage Adapters and Node instantiation]]
 * [[WTFs]]
 * [[Tests]]
+
+## Questions
+* Licenese - I don't think we need to add the `@license` tag's in each file (?)
