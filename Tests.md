@@ -1,0 +1,5 @@
+- Update tests to support autoloading.
+- Test workspaces are handled in a strange way
+- Move `phpunit.xml.dist` to root directory
+- Tidy up
+- Fixtures are obscure - they could be structured in a better way. e/g/ `/tests_general_base/numberPropertyNode` is used for binary tests.#
