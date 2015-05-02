@@ -7,6 +7,10 @@
 * TODO: Figure out whether storage adapters live in \Jackalope\Storage\Jackrabbit and so on or in \JackalopeJackrabbit\Storage
 * TODO: Decide if we keep appending `Interface` to interfaces
 
+## Architecture
+
+A class per PHPCR artifact, interacting with each other. Have a UnitOfWork (part of what ObjectManager is now). Also have a look at what ocramius is building, e.g. https://github.com/Ocramius/ChangeSet
+
 ## Nodes
 
 Only have one representation of Nodes throughout the application. We probably need an extened interface for internal methods e.g. to update properties without validation (Versioning has to update a lot of protected properties for example). See [[Storage Adapters and Node instantiation]]
