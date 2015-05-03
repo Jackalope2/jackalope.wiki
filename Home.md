@@ -9,4 +9,4 @@ Lets plan how to refactor jackalope!
 
 ## Questions
 * PHP version - what should be the minimal version of PHP for Jackalope2? dbu suggests > 5.3. should we go with 5.4?
-* Licenese - I don't think we need to add the `@license` tag's in each file (?)
+* License - I don't think we need to add the `@license` tag's in each file (?)
