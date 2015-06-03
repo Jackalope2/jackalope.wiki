@@ -20,3 +20,5 @@ Only have one representation of Nodes throughout the application. We probably ne
 Maybe we should make the factory usage more explicit, as in ``createNode`` and then use a __call method that determines the class name. This could then be used to overwrite the most common calls with explicit methods for [performance](https://github.com/jackalope/jackalope/pull/272), and would make it a lot more convenient to override specific classes.
 
 Or we could go with a more radical approach. We currently do mostly dependency injection, but not consequently, and its all hardcoded in a couple of classes. A DI container might make this more elegant and also more flexible to plug or not plug certain functionalities.
+
+See for example https://github.com/jackalope/jackalope/pull/285#discussion_r31403374
